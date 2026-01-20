@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Investment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="investment-body">
+
+<div class="investment-container">
+    <h1>➕ Add Investment</h1>
+    <p class="subtitle">Build your portfolio smartly</p>
+
+    <input type="text" id="stock" placeholder="Stock Symbol (e.g. TCS)">
+    <input type="number" id="quantity" placeholder="Quantity">
+    <input type="number" id="price" placeholder="Buy Price">
+
+    <button onclick="addInvestment()">Add Investment</button>
+
+    <p id="msg" class="success"></p>
+
+    <a href="portfolio.html" class="link">📊 View Portfolio</a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
